@@ -1,0 +1,21 @@
+{
+  "name": "moskvichka-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx --env-file=.env src/index.ts"
+  },
+  "dependencies": {
+    "@grammyjs/conversations": "^2.1.1",
+    "better-sqlite3": "^12.8.0",
+    "grammy": "^1.41.1",
+    "https-proxy-agent": "^8.0.0",
+    "sharp": "^0.34.5",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20"
+  }
+}
